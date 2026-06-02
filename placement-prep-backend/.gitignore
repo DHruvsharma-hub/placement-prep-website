@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+coverage/
+dist/
+ml-service/__pycache__/
+ml-service/models/*.pkl
+ml-service/venv/
+.DS_Store
