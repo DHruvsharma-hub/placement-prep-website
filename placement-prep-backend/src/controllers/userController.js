@@ -61,9 +61,16 @@ const updateProfile = async (req, res, next) => {
 const uploadResume = async (req, res, next) => {
   try {
     if (!req.file) return errorResponse(res, 400, 'No file uploaded');
+    
+    // Determine path based on Cloudinary vs local upload
+    const isCloudinary = req.file.path.startsWith('http');
+    const resumeUrl = isCloudinary 
+      ? req.file.path 
+      : `/uploads/${req.file.filename}`;
+
     const user = await User.findByIdAndUpdate(
       req.user._id,
-      { resumeUrl: req.file.path },
+      { resumeUrl },
       { new: true }
     );
     return successResponse(res, 200, 'Resume uploaded', { resumeUrl: user.resumeUrl });

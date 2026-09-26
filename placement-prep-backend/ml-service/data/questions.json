@@ -1,0 +1,3565 @@
+[
+  {
+    "id": "synthetic_q_30",
+    "text": "Find the shortest path in a weighted graph using Dijkstra's algorithm with a priority queue.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 3,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_245",
+    "text": "12 men can complete a work in 18 days. After 6 days, 4 more men join. How many more days to complete? Explain step by step.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 11,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_9",
+    "text": "Implement a function to reverse an array in place. Explain step by step.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 11,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_114",
+    "text": "What is the OSI model? Name all 7 layers. Give an example.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 8,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_208",
+    "text": "Design a real-time collaborative document editor like Google Docs with conflict resolution. Give an example.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 10,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_105",
+    "text": "Explain the CAP theorem and how databases like Cassandra and MongoDB make trade-offs. What is the time complexity?",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_90",
+    "text": "Explain normalization and describe 1NF, 2NF, 3NF and BCNF with examples. Compare approaches.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 7,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_65",
+    "text": "How does the OS implement demand paging with page replacement using the clock algorithm? Compare approaches.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 6,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_177",
+    "text": "Design a plugin system using the Strategy and Factory design patterns.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 11,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_210",
+    "text": "Design a real-time ride-matching system like Uber with geospatial indexing.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 8,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_157",
+    "text": "What is a copy constructor and when is it called?",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 13,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_200",
+    "text": "How would you design an e-commerce product catalog with search? Compare approaches.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 5,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_178",
+    "text": "Explain the Liskov Substitution Principle and provide a non-trivial violation example with fix. What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 14,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_212",
+    "text": "Design Twitter's home timeline with fan-out-on-write vs fan-out-on-read trade-offs. Explain in detail.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 12,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_38",
+    "text": "Explain the difference between a process and a program. What is the time complexity?",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 2,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_180",
+    "text": "What is horizontal vs vertical scaling? Explain step by step.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 11,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_2",
+    "text": "Find the maximum element in an array. Write code.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 7,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_83",
+    "text": "Write a SQL query to select all employees with salary greater than 50000. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_131",
+    "text": "Explain the TCP three-way handshake process. Write code.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 16,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_17",
+    "text": "Find the longest common subsequence of two strings. Write code.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_48",
+    "text": "Describe the producer-consumer problem and one solution using semaphores. Explain in detail.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 18,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_207",
+    "text": "Design a real-time collaborative document editor like Google Docs with conflict resolution. Give an example.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 13,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_39",
+    "text": "What is a PCB (Process Control Block)? Give an example.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 12,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_53",
+    "text": "What is virtual memory and how does demand paging work? Give an example.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 7,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_224",
+    "text": "If the cost price is 100 and selling price is 120, what is the profit percentage? Explain in detail.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 10,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_5",
+    "text": "Implement a queue using two stacks.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 8,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_22",
+    "text": "Check if a binary tree is height-balanced. Compare approaches.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 18,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_40",
+    "text": "What is an operating system? List its main functions. Compare approaches.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 9,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_240",
+    "text": "A sum of money doubles itself at compound interest in 5 years. In how many years will it become 8 times? Compare approaches.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 19,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_195",
+    "text": "Design a basic chat application with real-time messaging. Give an example.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 11,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_109",
+    "text": "What is DNS and how does it work? Give an example.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 11,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_204",
+    "text": "Design a video streaming platform like YouTube that handles 1 billion daily views. Explain in detail.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 11,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_226",
+    "text": "Find the simple interest on Rs. 1000 at 10% for 2 years.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 5,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "6a1f1ba1c0852c8f362e2642",
+    "text": "1.BST",
+    "topic": "other",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 1,
+    "tags": []
+  },
+  {
+    "id": "synthetic_q_77",
+    "text": "What is a view in SQL and how is it different from a table? Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 11,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_87",
+    "text": "Write a query using window functions to rank employees by salary within departments. Write code.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_183",
+    "text": "What is horizontal vs vertical scaling? What is the time complexity?",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 10,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_184",
+    "text": "What is an API gateway? Give an example.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 9,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_141",
+    "text": "Explain BGP (Border Gateway Protocol) and how autonomous systems exchange routing information. Give an example.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 15,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_0",
+    "text": "Merge two sorted arrays into one sorted array. Give an example.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_237",
+    "text": "In how many ways can 5 people be seated in a row? Compare approaches.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 20,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_181",
+    "text": "What is an API gateway? Give an example.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 7,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_219",
+    "text": "Solve: 15% of 200. What is the time complexity?",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_182",
+    "text": "What is a load balancer and why is it needed?",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 17,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_243",
+    "text": "A clock shows 3:15. What is the angle between the hour and minute hands? Explain in detail.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 5,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_126",
+    "text": "How does DHCP assign IP addresses to clients? Write code.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 9,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_113",
+    "text": "What is the OSI model? Name all 7 layers. Explain step by step.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 13,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_134",
+    "text": "Describe how a DDoS mitigation system detects and filters attack traffic. Explain in detail.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 7,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_158",
+    "text": "Explain method overloading vs method overriding with code examples. What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 13,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_165",
+    "text": "What is the difference between shallow copy and deep copy? Give an example.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 20,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_23",
+    "text": "Implement BFS and DFS traversal for a graph. What is the time complexity?",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 17,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_93",
+    "text": "Explain the difference between clustered and non-clustered indexes.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 4,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_82",
+    "text": "What is a view in SQL and how is it different from a table? Explain step by step.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 7,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_33",
+    "text": "Merge K sorted linked lists using a min-heap in O(N log K) time.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 19,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_239",
+    "text": "In how many ways can 5 people be seated in a row? Compare approaches.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 18,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_128",
+    "text": "Explain how ARP (Address Resolution Protocol) works. Explain in detail.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 20,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_213",
+    "text": "Design a video streaming platform like YouTube that handles 1 billion daily views. Compare approaches.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 3,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_122",
+    "text": "Explain how ARP (Address Resolution Protocol) works. What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 19,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_92",
+    "text": "Explain normalization and describe 1NF, 2NF, 3NF and BCNF with examples. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 5,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_98",
+    "text": "Explain how distributed consensus (Raft/Paxos) is used in distributed databases. Give an example.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 17,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_152",
+    "text": "What is the difference between a class and an object? What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 11,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_18",
+    "text": "Find the kth largest element in an unsorted array. Give an example.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 18,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_247",
+    "text": "A sum of money doubles itself at compound interest in 5 years. In how many years will it become 8 times? What is the time complexity?",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 12,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_3",
+    "text": "Implement a function to reverse an array in place. Explain in detail.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 14,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_130",
+    "text": "What is NAT (Network Address Translation) and why is it used? Give an example.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 8,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_6",
+    "text": "What is an array and how does it differ from a linked list?",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_147",
+    "text": "What is the difference between a class and an object? What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 20,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_28",
+    "text": "Implement a self-balancing AVL tree with rotations. Explain in detail.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 10,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_8",
+    "text": "Implement a function to reverse an array in place. Explain in detail.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_68",
+    "text": "Describe how copy-on-write works in fork() and its performance implications. Compare approaches.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 11,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_170",
+    "text": "Design a generic type-safe container class in C++ using CRTP (Curiously Recurring Template Pattern).",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 5,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_63",
+    "text": "Explain the internals of how the ext4 file system manages inodes and journaling. Compare approaches.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 3,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_56",
+    "text": "Explain the difference between process and thread with examples. Explain step by step.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 10,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_135",
+    "text": "How does QUIC protocol improve on TCP+TLS and what are its design trade-offs?",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 1,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_64",
+    "text": "Explain TLB (Translation Lookaside Buffer) shootdown in multiprocessor systems. Give an example.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 3,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_230",
+    "text": "Find the compound interest on Rs. 10000 at 10% per annum for 2 years compounded annually. Write code.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 10,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_116",
+    "text": "What is the difference between TCP and UDP? Explain step by step.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 17,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_176",
+    "text": "Explain how the C++ compiler implements virtual dispatch through vtables and vptrs at the assembly level. What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 12,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_217",
+    "text": "If the cost price is 100 and selling price is 120, what is the profit percentage? Explain in detail.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 17,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_11",
+    "text": "Find the second largest element in an array. Explain in detail.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_44",
+    "text": "Explain what a context switch is. Explain in detail.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 17,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_244",
+    "text": "Two trains start simultaneously from stations A and B towards each other at speeds 60 and 40 km/hr. They are 200 km apart. When will they meet and how far from A? Write code.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 13,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_227",
+    "text": "A train travels 60 km in 1 hour. What is its speed in m/s? Write code.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 1,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_119",
+    "text": "What is the difference between a hub, switch, and router? What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 5,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_124",
+    "text": "What happens when you type a URL in the browser? Explain each step. Explain in detail.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 5,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_43",
+    "text": "Explain the difference between a process and a program. Explain step by step.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 18,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_156",
+    "text": "What is the difference between an abstract class and an interface?",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 15,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_66",
+    "text": "Describe how the Linux CFS (Completely Fair Scheduler) works internally. Compare approaches.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 4,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_173",
+    "text": "Implement a memory pool allocator using placement new and custom deleters. Write code.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 2,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_161",
+    "text": "Explain polymorphism with runtime and compile-time examples in Java or C++. What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 10,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_61",
+    "text": "How does the OS implement demand paging with page replacement using the clock algorithm? Explain in detail.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 9,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_151",
+    "text": "What is the difference between a class and an object? Compare approaches.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 18,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_27",
+    "text": "Solve the travelling salesman problem using dynamic programming with bitmask. Explain in detail.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_60",
+    "text": "Explain how the Linux kernel handles memory mapping with mmap.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 15,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_129",
+    "text": "Explain the sliding window protocol in TCP. Give an example.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 20,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_193",
+    "text": "Design a URL shortener like Bitly. Explain step by step.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 10,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_175",
+    "text": "Implement a memory pool allocator using placement new and custom deleters. Give an example.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 20,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_101",
+    "text": "Design a database schema for a social media platform handling millions of users with sharding strategy. What is the time complexity?",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_104",
+    "text": "Design a query optimization plan for a complex JOIN across 5 tables with billions of rows. Compare approaches.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 13,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_201",
+    "text": "How would you design an e-commerce product catalog with search? Explain in detail.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 15,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_234",
+    "text": "Three pipes can fill a tank in 10, 15, and 20 hours. How long to fill the tank if all three work together? Explain step by step.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 4,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_46",
+    "text": "Explain what a context switch is. Explain step by step.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 19,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_54",
+    "text": "Explain the banker's algorithm for deadlock avoidance. Compare approaches.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 9,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_67",
+    "text": "Explain the internals of how the ext4 file system manages inodes and journaling.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 13,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_106",
+    "text": "Implement a custom database transaction log with WAL (Write-Ahead Logging). What is the time complexity?",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 18,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_62",
+    "text": "How does the OS implement demand paging with page replacement using the clock algorithm? Give an example.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 8,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_214",
+    "text": "Design a stock exchange matching engine with sub-millisecond latency. Give an example.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 16,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_190",
+    "text": "What is horizontal vs vertical scaling? Explain step by step.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 20,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_76",
+    "text": "Explain the difference between DELETE and TRUNCATE in SQL. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 10,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_138",
+    "text": "Describe how a DDoS mitigation system detects and filters attack traffic. Explain step by step.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 15,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_220",
+    "text": "Find the average of 10, 20, 30, 40, and 50. Write code.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 20,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_86",
+    "text": "Explain the concept of a transaction isolation level (READ COMMITTED vs SERIALIZABLE). Write code.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 7,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_187",
+    "text": "What is microservices architecture? Compare approaches.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 20,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_55",
+    "text": "What is thrashing and how can it be prevented? What is the time complexity?",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 13,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_164",
+    "text": "Explain SOLID principles with practical examples.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 16,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_235",
+    "text": "Three pipes can fill a tank in 10, 15, and 20 hours. How long to fill the tank if all three work together?",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 14,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_169",
+    "text": "Design a generic type-safe container class in C++ using CRTP (Curiously Recurring Template Pattern). Give an example.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 20,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_79",
+    "text": "What is a view in SQL and how is it different from a table? Write code.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 13,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_117",
+    "text": "What is DNS and how does it work? What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 19,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_7",
+    "text": "Merge two sorted arrays into one sorted array. Give an example.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 12,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_202",
+    "text": "How would you design a key-value store like Redis? What is the time complexity?",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 2,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_189",
+    "text": "What is a load balancer and why is it needed?",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 15,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_81",
+    "text": "Explain the difference between CHAR and VARCHAR data types. Give an example.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_242",
+    "text": "A clock shows 3:15. What is the angle between the hour and minute hands? Write code.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 15,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_206",
+    "text": "Design a video streaming platform like YouTube that handles 1 billion daily views. Write code.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 18,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_132",
+    "text": "Explain how TCP congestion control works (slow start, congestion avoidance, fast retransmit). Give an example.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 16,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_125",
+    "text": "Explain the TCP three-way handshake process. Compare approaches.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 14,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_1",
+    "text": "Implement a stack using an array. What is the time complexity?",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 10,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_15",
+    "text": "Find the number of islands in a 2D binary grid. What is the time complexity?",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 5,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_163",
+    "text": "What is the difference between an abstract class and an interface? Explain in detail.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 1,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_31",
+    "text": "Solve the 0/1 Knapsack problem using dynamic programming with space optimization. Compare approaches.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 6,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_218",
+    "text": "Find the simple interest on Rs. 1000 at 10% for 2 years. Explain in detail.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 2,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_70",
+    "text": "Describe how copy-on-write works in fork() and its performance implications. Compare approaches.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 20,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_36",
+    "text": "What is an operating system? List its main functions. Write code.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 20,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_103",
+    "text": "Implement a custom database transaction log with WAL (Write-Ahead Logging). Compare approaches.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_89",
+    "text": "What is a stored procedure? Write one to calculate running totals. Give an example.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 15,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_238",
+    "text": "Find the compound interest on Rs. 10000 at 10% per annum for 2 years compounded annually. Write code.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 7,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_45",
+    "text": "What are the different states of a process? Give an example.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 6,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_188",
+    "text": "What is a CDN and how does it help? Explain step by step.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 7,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_118",
+    "text": "What is an IP address? Explain IPv4 vs IPv6. What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 20,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_222",
+    "text": "Find the average of 10, 20, 30, 40, and 50. Give an example.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 10,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_51",
+    "text": "What is thrashing and how can it be prevented? Compare approaches.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 14,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_225",
+    "text": "If the cost price is 100 and selling price is 120, what is the profit percentage? Give an example.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 15,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_167",
+    "text": "What is the difference between shallow copy and deep copy? What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 15,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_216",
+    "text": "Find the simple interest on Rs. 1000 at 10% for 2 years. Compare approaches.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 10,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_160",
+    "text": "Explain method overloading vs method overriding with code examples. Explain in detail.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 6,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_196",
+    "text": "Design a URL shortener like Bitly.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 11,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_251",
+    "text": "Find the probability of drawing 2 red balls from a bag of 5 red and 3 blue balls without replacement. Give an example.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 3,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_97",
+    "text": "How does CockroachDB achieve serializable isolation in a distributed environment? Give an example.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_231",
+    "text": "A boat goes 12 km upstream in 3 hours and 12 km downstream in 2 hours. Find the speed of the current. Explain in detail.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 3,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_223",
+    "text": "Find the average of 10, 20, 30, 40, and 50. Give an example.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 7,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_4",
+    "text": "Write a function to count the frequency of elements in an array.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_69",
+    "text": "How does the OS implement demand paging with page replacement using the clock algorithm? Compare approaches.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 14,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_25",
+    "text": "Find all strongly connected components in a directed graph using Tarjan's algorithm. Compare approaches.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 20,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_88",
+    "text": "Explain the difference between clustered and non-clustered indexes. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 20,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_140",
+    "text": "Explain multicast routing protocols (PIM-SM) and their use in video streaming. Explain step by step.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 13,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_185",
+    "text": "What is the difference between SQL and NoSQL databases? Explain in detail.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 19,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_10",
+    "text": "Find the second largest element in an array.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 12,
+    "tags": [
+      "dsa",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_241",
+    "text": "12 men can complete a work in 18 days. After 6 days, 4 more men join. How many more days to complete?",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 4,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_91",
+    "text": "Write a query using window functions to rank employees by salary within departments. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 4,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_191",
+    "text": "What is an API gateway? What is the time complexity?",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 11,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_72",
+    "text": "What is a primary key in a database? Write code.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 2,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_29",
+    "text": "Implement a suffix array and use it for pattern matching. What is the time complexity?",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 11,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_203",
+    "text": "Design a basic chat application with real-time messaging. Give an example.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 11,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_127",
+    "text": "Explain how ARP (Address Resolution Protocol) works. Compare approaches.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 4,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_153",
+    "text": "What is the difference between a static method and an instance method?",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 15,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "6a1f1ba1c0852c8f362e2647",
+    "text": "2.LINKED LIST",
+    "topic": "other",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 1,
+    "tags": []
+  },
+  {
+    "id": "synthetic_q_146",
+    "text": "What is a constructor in OOP? Compare approaches.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 15,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_19",
+    "text": "Implement BFS and DFS traversal for a graph. Write code.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_85",
+    "text": "Write a SQL query to find the second highest salary in an employee table.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 14,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_229",
+    "text": "A and B can do a work in 12 days, B alone can do it in 20 days. In how many days can A do it alone? Give an example.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 18,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_250",
+    "text": "Two trains start simultaneously from stations A and B towards each other at speeds 60 and 40 km/hr. They are 200 km apart. When will they meet and how far from A?",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 4,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_228",
+    "text": "A boat goes 12 km upstream in 3 hours and 12 km downstream in 2 hours. Find the speed of the current. Give an example.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_73",
+    "text": "What are the different types of joins in SQL? Give an example.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 5,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_78",
+    "text": "Explain the difference between DELETE and TRUNCATE in SQL. What is the time complexity?",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 2,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_171",
+    "text": "Design a plugin system using the Strategy and Factory design patterns. Explain step by step.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 2,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_49",
+    "text": "Explain the banker's algorithm for deadlock avoidance. Give an example.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 6,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_47",
+    "text": "What is a PCB (Process Control Block)? Explain step by step.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 14,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_111",
+    "text": "What is the difference between a hub, switch, and router? Explain step by step.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 12,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_144",
+    "text": "What is method overloading? Give an example.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 2,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_154",
+    "text": "What is inheritance? Explain with an example. What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 9,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_96",
+    "text": "Explain the CAP theorem and how databases like Cassandra and MongoDB make trade-offs. Give an example.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_71",
+    "text": "Explain the working of the MLFQ (Multi-Level Feedback Queue) scheduler in detail. Explain step by step.",
+    "topic": "os",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 13,
+    "tags": [
+      "os",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_249",
+    "text": "Find the probability of drawing 2 red balls from a bag of 5 red and 3 blue balls without replacement. Give an example.",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 5,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_112",
+    "text": "What is a MAC address? Explain in detail.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 9,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_35",
+    "text": "Implement a self-balancing AVL tree with rotations. Give an example.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_192",
+    "text": "How would you design a key-value store like Redis? Give an example.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 7,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_34",
+    "text": "Implement a trie with wildcard search support. Compare approaches.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "6a189542820b1c0a0da644fa",
+    "text": "Binary Search: Implement Binary Search on a sorted array of integers. Return the index of target if found, otherwise return -1.",
+    "topic": "dsa",
+    "difficulty": "easy",
+    "companies": [
+      "Google",
+      "Microsoft",
+      "Amazon"
+    ],
+    "frequency": 48,
+    "tags": []
+  },
+  {
+    "id": "synthetic_q_159",
+    "text": "Explain polymorphism with runtime and compile-time examples in Java or C++. Compare approaches.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 11,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_145",
+    "text": "What is inheritance? Explain with an example. Write code.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 13,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_32",
+    "text": "Solve the 0/1 Knapsack problem using dynamic programming with space optimization. Explain in detail.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 16,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_52",
+    "text": "Explain the banker's algorithm for deadlock avoidance. Compare approaches.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 20,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_20",
+    "text": "Detect a cycle in a linked list using Floyd's algorithm. Compare approaches.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 6,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_12",
+    "text": "Implement a binary search tree with insert and search operations. What is the time complexity?",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 11,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_221",
+    "text": "Find the average of 10, 20, 30, 40, and 50. Write code.",
+    "topic": "aptitude",
+    "difficulty": "easy",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 2,
+    "tags": [
+      "aptitude",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_162",
+    "text": "What is the difference between shallow copy and deep copy? Write code.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 6,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_123",
+    "text": "Explain how ARP (Address Resolution Protocol) works. Write code.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 18,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_209",
+    "text": "Design a distributed task scheduler that handles millions of cron jobs with fault tolerance. Explain step by step.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 9,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_94",
+    "text": "Explain the difference between clustered and non-clustered indexes. What is the time complexity?",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_194",
+    "text": "Design a basic chat application with real-time messaging. Compare approaches.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 10,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_215",
+    "text": "Design a real-time collaborative document editor like Google Docs with conflict resolution. Explain in detail.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 16,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_172",
+    "text": "Explain how the C++ compiler implements virtual dispatch through vtables and vptrs at the assembly level. Compare approaches.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 19,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_24",
+    "text": "Solve the travelling salesman problem using dynamic programming with bitmask. Explain step by step.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_150",
+    "text": "What is encapsulation? Give a simple example. Explain step by step.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_14",
+    "text": "Implement a LRU cache with O(1) get and put. Explain step by step.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 1,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_100",
+    "text": "Design a query optimization plan for a complex JOIN across 5 tables with billions of rows. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_75",
+    "text": "What is a primary key in a database? Explain step by step.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 15,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_42",
+    "text": "Explain the difference between a process and a program. Explain in detail.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 4,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_110",
+    "text": "What is HTTP? How is it different from HTTPS? What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 1,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_21",
+    "text": "Find the longest substring without repeating characters. Give an example.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 15,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_139",
+    "text": "How does QUIC protocol improve on TCP+TLS and what are its design trade-offs? What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 2,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_80",
+    "text": "What is a view in SQL and how is it different from a table? Compare approaches.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 5,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_248",
+    "text": "A clock shows 3:15. What is the angle between the hour and minute hands? What is the time complexity?",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 10,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_149",
+    "text": "What is the difference between a static method and an instance method? Compare approaches.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 15,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_232",
+    "text": "Find the compound interest on Rs. 10000 at 10% per annum for 2 years compounded annually. Give an example.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 18,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_26",
+    "text": "Merge K sorted linked lists using a min-heap in O(N log K) time. Write code.",
+    "topic": "dsa",
+    "difficulty": "hard",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 18,
+    "tags": [
+      "dsa",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_121",
+    "text": "What is NAT (Network Address Translation) and why is it used? Compare approaches.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 10,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_211",
+    "text": "Design a distributed task scheduler that handles millions of cron jobs with fault tolerance. What is the time complexity?",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 7,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_143",
+    "text": "Explain multicast routing protocols (PIM-SM) and their use in video streaming. Explain step by step.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 18,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_179",
+    "text": "Implement the Observer pattern for a real-time notification system with thread safety. Write code.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 5,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_186",
+    "text": "What is microservices architecture? Give an example.",
+    "topic": "system_design",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 16,
+    "tags": [
+      "system_design",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_16",
+    "text": "Check if a binary tree is height-balanced.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 15,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_168",
+    "text": "Implement the Observer pattern for a real-time notification system with thread safety. Give an example.",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 1,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_166",
+    "text": "What is the difference between shallow copy and deep copy? Explain in detail.",
+    "topic": "oops",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 19,
+    "tags": [
+      "oops",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_41",
+    "text": "What is an operating system? List its main functions. Explain step by step.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "Microsoft"
+    ],
+    "frequency": 10,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_57",
+    "text": "Explain the difference between process and thread with examples. Give an example.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 10,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_233",
+    "text": "Three pipes can fill a tank in 10, 15, and 20 hours. How long to fill the tank if all three work together?",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 1,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_136",
+    "text": "Explain the internals of how a load balancer distributes traffic using consistent hashing. What is the time complexity?",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 7,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_236",
+    "text": "Three pipes can fill a tank in 10, 15, and 20 hours. How long to fill the tank if all three work together? Explain in detail.",
+    "topic": "aptitude",
+    "difficulty": "medium",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 19,
+    "tags": [
+      "aptitude",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_198",
+    "text": "Design a URL shortener like Bitly. Compare approaches.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 7,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_142",
+    "text": "Describe how a DDoS mitigation system detects and filters attack traffic. Compare approaches.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 8,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_108",
+    "text": "What is HTTP? How is it different from HTTPS? Give an example.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Google"
+    ],
+    "frequency": 2,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_197",
+    "text": "How would you design a key-value store like Redis? What is the time complexity?",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Adobe"
+    ],
+    "frequency": 20,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_107",
+    "text": "Explain MVCC (Multi-Version Concurrency Control) as implemented in PostgreSQL. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 17,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_246",
+    "text": "Find the probability of drawing 2 red balls from a bag of 5 red and 3 blue balls without replacement. What is the time complexity?",
+    "topic": "aptitude",
+    "difficulty": "hard",
+    "companies": [
+      "JPMorgan Chase"
+    ],
+    "frequency": 1,
+    "tags": [
+      "aptitude",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_174",
+    "text": "Implement the Observer pattern for a real-time notification system with thread safety. What is the time complexity?",
+    "topic": "oops",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 6,
+    "tags": [
+      "oops",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_205",
+    "text": "Design a distributed task scheduler that handles millions of cron jobs with fault tolerance.",
+    "topic": "system_design",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 9,
+    "tags": [
+      "system_design",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_50",
+    "text": "What are the necessary conditions for deadlock? Write code.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 18,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_84",
+    "text": "Explain the concept of a transaction isolation level (READ COMMITTED vs SERIALIZABLE). Write code.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 19,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_13",
+    "text": "Find the longest common subsequence of two strings. Compare approaches.",
+    "topic": "dsa",
+    "difficulty": "medium",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 12,
+    "tags": [
+      "dsa",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_95",
+    "text": "Write a query using window functions to rank employees by salary within departments. Explain in detail.",
+    "topic": "dbms",
+    "difficulty": "medium",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 7,
+    "tags": [
+      "dbms",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_120",
+    "text": "What is NAT (Network Address Translation) and why is it used? Explain step by step.",
+    "topic": "cn",
+    "difficulty": "medium",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 19,
+    "tags": [
+      "cn",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_37",
+    "text": "Explain the difference between a process and a program.",
+    "topic": "os",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 16,
+    "tags": [
+      "os",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_137",
+    "text": "How does QUIC protocol improve on TCP+TLS and what are its design trade-offs?",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 15,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_59",
+    "text": "What is thrashing and how can it be prevented?",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "Infosys"
+    ],
+    "frequency": 18,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_155",
+    "text": "What are access modifiers (public, private, protected)? Explain step by step.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 6,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_58",
+    "text": "Explain the difference between process and thread with examples. Write code.",
+    "topic": "os",
+    "difficulty": "medium",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 7,
+    "tags": [
+      "os",
+      "medium"
+    ]
+  },
+  {
+    "id": "synthetic_q_102",
+    "text": "Explain MVCC (Multi-Version Concurrency Control) as implemented in PostgreSQL. What is the time complexity?",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Flipkart"
+    ],
+    "frequency": 9,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_148",
+    "text": "What are the four pillars of Object-Oriented Programming? Explain step by step.",
+    "topic": "oops",
+    "difficulty": "easy",
+    "companies": [
+      "Deloitte"
+    ],
+    "frequency": 5,
+    "tags": [
+      "oops",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_99",
+    "text": "Design a database schema for a social media platform handling millions of users with sharding strategy. Write code.",
+    "topic": "dbms",
+    "difficulty": "hard",
+    "companies": [
+      "Amazon"
+    ],
+    "frequency": 2,
+    "tags": [
+      "dbms",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_115",
+    "text": "What is an IP address? Explain IPv4 vs IPv6. Write code.",
+    "topic": "cn",
+    "difficulty": "easy",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 5,
+    "tags": [
+      "cn",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_133",
+    "text": "How does IPSec VPN tunnel mode work at the packet level? Explain in detail.",
+    "topic": "cn",
+    "difficulty": "hard",
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "frequency": 16,
+    "tags": [
+      "cn",
+      "hard"
+    ]
+  },
+  {
+    "id": "synthetic_q_74",
+    "text": "What are the different types of joins in SQL? Give an example.",
+    "topic": "dbms",
+    "difficulty": "easy",
+    "companies": [
+      "TCS"
+    ],
+    "frequency": 5,
+    "tags": [
+      "dbms",
+      "easy"
+    ]
+  },
+  {
+    "id": "synthetic_q_199",
+    "text": "How would you design a key-value store like Redis? Compare approaches.",
+    "topic": "system_design",
+    "difficulty": "medium",
+    "companies": [
+      "Wipro"
+    ],
+    "frequency": 16,
+    "tags": [
+      "system_design",
+      "medium"
+    ]
+  }
+]

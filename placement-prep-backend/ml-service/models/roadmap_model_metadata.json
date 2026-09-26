@@ -1,0 +1,18 @@
+{
+  "training_date": "2026-08-22T13:33:25.923908",
+  "dataset_size": 401,
+  "real_rows": 1,
+  "synthetic_rows": 400,
+  "test_exact_match_accuracy": 0.2099,
+  "hamming_loss": 0.142,
+  "average_per_subject_f1": 0.7819,
+  "best_hyperparameters": {
+    "n_estimators": 50,
+    "max_depth": 4,
+    "learning_rate": 0.05
+  },
+  "xgboost_version": "3.4.1",
+  "sklearn_version": "1.4.2",
+  "algorithm": "MultiOutputClassifier(XGBClassifier)",
+  "fix_applied": "Grid search hyperparameter tuning, increased dataset to 400 synthetic rows"
+}

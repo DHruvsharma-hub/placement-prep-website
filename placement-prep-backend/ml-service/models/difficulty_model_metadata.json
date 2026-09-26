@@ -1,0 +1,15 @@
+{
+  "training_date": "2026-08-22T13:33:26.247901",
+  "dataset_size": 255,
+  "dataset_used_for_training": 255,
+  "real_rows": 3,
+  "synthetic_rows": 252,
+  "hr_excluded": true,
+  "train_accuracy": 0.9412,
+  "test_accuracy": 0.8431,
+  "cv_mean_accuracy": 0.7804,
+  "cv_std": 0.0288,
+  "sklearn_version": "1.4.2",
+  "algorithm": "TF-IDF + LogisticRegression (class_weight=balanced)",
+  "fix_applied": "Replaced random difficulty labels with rule-based labels correlated to question complexity"
+}

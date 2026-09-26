@@ -10,7 +10,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { Input, Select } from "@/components/ui/Input";
-import { Compass, BookOpen, Upload, ShieldCheck, Building2, Plus, ArrowRight } from "lucide-react";
+import { Compass, BookOpen, Upload, ShieldCheck, Building2, Plus, ArrowRight, TrendingUp } from "lucide-react";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import toast from "react-hot-toast";
@@ -243,6 +243,9 @@ export default function DashboardPage() {
             </Link>
             <Link href="/ai/resume-matcher" className="flex items-center gap-2 text-sm text-[#C05800] hover:underline">
               <Upload className="h-4 w-4" /> Match Resume with Role
+            </Link>
+            <Link href="/ai/selection-probability" className="flex items-center gap-2 text-sm text-[#C05800] hover:underline">
+              <TrendingUp className="h-4 w-4" /> Calculate Selection Probability
             </Link>
             <Link href="/questions" className="flex items-center gap-2 text-sm text-[#C05800] hover:underline">
               <BookOpen className="h-4 w-4" /> Practice Questions

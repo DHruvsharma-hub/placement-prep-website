@@ -1,0 +1,18 @@
+{
+  "training_date": "2026-08-22T13:33:14.472100",
+  "dataset_size": 401,
+  "real_rows": 1,
+  "synthetic_rows": 400,
+  "train_accuracy": 0.8906,
+  "test_accuracy": 0.7037,
+  "precision": 0.6964,
+  "recall": 0.8478,
+  "f1_score": 0.7647,
+  "roc_auc": 0.7053,
+  "cv_mean_accuracy": 0.6709,
+  "cv_std": 0.0618,
+  "xgboost_version": "3.4.1",
+  "sklearn_version": "1.4.2",
+  "algorithm": "XGBClassifier (binary)",
+  "fix_applied": "Removed data leakage in resume_match_score, added noise to outcome labels"
+}
